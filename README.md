@@ -1,5 +1,3 @@
-# monthly-expense-tracker
-Python and pandas app for tracking monthly income and expenses, with category summaries and spending analysis
 # Monthly Expense Tracker
 
 A simple command-line application in Python for tracking personal income and expenses. It stores transactions in a CSV file, shows monthly summaries by category, and analyzes your spending.
