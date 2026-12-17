@@ -32,7 +32,7 @@ monthly-expense-tracker/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/monthly-expense-tracker.git
+git clone https://github.com/958kemy1919/monthly-expense-tracker.git
 cd monthly-expense-tracker
 ```
 
